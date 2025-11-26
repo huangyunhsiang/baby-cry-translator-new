@@ -1,0 +1,9 @@
+streamlit
+numpy
+scipy
+librosa
+matplotlib
+plotly
+streamlit-mic-recorder
+soundfile
+sounddevice
